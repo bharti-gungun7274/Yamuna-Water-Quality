@@ -1,0 +1,6 @@
+Date,BOD,COD,DO,pH,NDTI,Pollution_Level,Water_Quality_Risk_Score,Risk_Category
+2023-01-15,18,45,4.2,7.6,0.21,Moderate Pollution,0.5304545454545454,Medium Risk
+2023-03-15,22,51,3.8,7.8,0.27,Moderate Pollution,0.6569913419913421,Medium Risk
+2023-06-15,30,66,3.1,8.1,0.35,High Pollution,0.8892857142857142,High Risk
+2023-09-15,25,58,3.5,7.9,0.31,High Pollution,0.7577922077922078,High Risk
+2023-12-15,20,49,4.0,7.7,0.24,Moderate Pollution,0.5975108225108225,Medium Risk
